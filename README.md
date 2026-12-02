@@ -7,7 +7,7 @@ Gosto de entender como as coisas funcionam por trás das telas, do banco de dado
 ### 🛠️ Tecnologias que estou usando
 - **Backend:** C# · .NET · APIs REST
 - **Banco de dados:** PostgreSQL
-- **Frontend:** HTML · CSS · JavaScript
+- **Frontend:** HTML · CSS · JavaScript . React
 - **Ferramentas:** Git · GitHub · Trello
 
 ### 📚 No momento
