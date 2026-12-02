@@ -1,8 +1,21 @@
 :construction::statue_of_liberty::books:
+# Olá, eu sou o Nyckolas 👋
 
-# 'Desenvolvedor front end' 👋
+Estudante de programação em busca de me tornar **desenvolvedor Full Stack**.
+Gosto de entender como as coisas funcionam por trás das telas, do banco de dados à interface.
 
-Sou um estudante dedicado de **Desenvolvimento Front-End**, com foco em aprender e aprimorar minhas habilidades em **HTML**, **CSS** e **JavaScript**.
+### 🛠️ Tecnologias que estou usando
+- **Backend:** C# · .NET · APIs REST
+- **Banco de dados:** PostgreSQL
+- **Frontend:** HTML · CSS · JavaScript
+- **Ferramentas:** Git · GitHub · Trello
+
+### 📚 No momento
+- Construindo APIs com .NET e PostgreSQL
+- Estudando boas práticas de segurança, modelagem de dados e organização de projetos com metodologias ágeis
+
+### 🤝 Vamos conversar
+Aberto a trocar ideias, colaborar em projetos e aprender com a comunidade.
 Sinta-se à vontade para explorar meus repositórios e acompanhar meu progresso!
 
 🚀
