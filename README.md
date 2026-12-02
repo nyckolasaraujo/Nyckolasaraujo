@@ -14,8 +14,7 @@ Gosto de entender como as coisas funcionam por trás das telas, do banco de dado
 - Construindo APIs com .NET e PostgreSQL
 - Estudando boas práticas de segurança, modelagem de dados e organização de projetos com metodologias ágeis
 
-### 🤝 Vamos conversar
-Aberto a trocar ideias, colaborar em projetos e aprender com a comunidade.
+### 🤝 
 Sinta-se à vontade para explorar meus repositórios e acompanhar meu progresso!
 
 🚀
