@@ -1,21 +1,24 @@
 :construction::statue_of_liberty::books:
-# Olá, eu sou o Nyckolas 👋
+# Olá, eu sou o Nyckolas Araujo 👋
 
-Estudante de programação em busca de me tornar **desenvolvedor Full Stack**.
-Gosto de entender como as coisas funcionam por trás das telas, do banco de dados à interface.
+Estudante de programação e estagiário em desenvolvimento, com foco em **back-end com .NET**.
 
-### 🛠️ Tecnologias que estou usando
-- **Backend:** C# · .NET · APIs REST
-- **Banco de dados:** PostgreSQL
-- **Frontend:** HTML · CSS · JavaScript . React
-- **Ferramentas:** Git · GitHub · Trello
+### 🚀 O que estou fazendo
+- Desenvolvendo uma API REST com .NET 10 e PostgreSQL
+- Usando Docker Compose para subir a API e o banco com um único comando
+- Praticando o fluxo de equipe com Git, branches e pull requests
 
-### 📚 No momento
-- Construindo APIs com .NET e PostgreSQL
-- Estudando boas práticas de segurança, modelagem de dados e organização de projetos com metodologias ágeis
+### 🛠️ Tecnologias
+**Back-end:** C# · .NET 10 · ASP.NET Core
+**Banco de dados:** PostgreSQL
+**DevOps:** Docker · Docker Compose
+**Ferramentas:** Git · GitHub · VS Code
 
-### 🤝 
-Sinta-se à vontade para explorar meus repositórios e acompanhar meu progresso!
+### 📚 Estudando agora
+Front-end e integração com APIs
+
+### 📌 Projeto em destaque
+[brskins-academy](https://github.com/nyckolasaraujo/brskins-academy): exercícios do meu estágio, com API em .NET e PostgreSQL rodando em Docker
 
 🚀
 
